@@ -12,3 +12,6 @@ filesystem/packages/mosys/mosys-*
 
 # But keep Nushell scripts and makefiles
 !filesystem/packages/**/*.nu
+
+# Initramfs staging dir
+initramfs/build/armhf/initramfs-stage
