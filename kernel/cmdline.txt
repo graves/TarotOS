@@ -1,0 +1,1 @@
+cros_secure root=PARTUUID=11f2a19a-2cf9-a048-bfe7-8dc8daf009bb/PARTNROFF=1 rootfstype=ext4 rootwait ro net.ifnames=0 btusb.enable_autosuspend=n console=ttyS2,115200n8 earlyprintk=ttyS2,115200n8 console=tty1 

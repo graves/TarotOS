@@ -1,0 +1,14 @@
+.Spotlight-V100
+.fseventsd
+PrawnOS
+
+# Kernel + filesystem build dirs
+kernel/build/*
+filesystem/build/*
+
+# Ignore unpacked source trees inside each package
+filesystem/packages/flashmap/flashmap-*
+filesystem/packages/mosys/mosys-*
+
+# But keep Nushell scripts and makefiles
+!filesystem/packages/**/*.nu
